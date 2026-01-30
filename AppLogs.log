@@ -1,0 +1,15 @@
+2026-01-27 11:03:59,720(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a debug message. 
+2026-01-27 11:03:59,727(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is an info message. 
+2026-01-27 11:03:59,727(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a warn message. 
+2026-01-27 11:03:59,727(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is an error message. 
+2026-01-27 11:03:59,727(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a fatal message. 
+2026-01-27 11:07:42,080(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a debug message. 
+2026-01-27 11:07:42,088(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is an info message. 
+2026-01-27 11:07:42,088(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a warn message. 
+2026-01-27 11:07:42,088(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is an error message. 
+2026-01-27 11:07:42,088(dd-MMM-yyyy hh: mm: ss z) [main] com.example.first.ReportGenerator main - This is a fatal message. 
+This is a debug message.
+This is an info message.
+This is a warn message.
+This is an error message.
+This is a fatal message.
